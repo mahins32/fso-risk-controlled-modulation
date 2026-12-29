@@ -1,0 +1,1121 @@
+error,controller,link,snr,limit,loss,of_ideal
+none,outer loop,42 m,6,0.01,0.00993761,0.935157
+none,outer loop,42 m,10,0.01,0.0099925,0.956618
+none,outer loop,42 m,14,0.01,0.00996609,0.95111
+none,outer loop,42 m,18,0.01,0.00993969,0.976609
+none,outer loop,42 m,6,0.05,0.0499437,0.927575
+none,outer loop,42 m,10,0.05,0.0499618,0.926952
+none,outer loop,42 m,14,0.05,0.0499583,0.927291
+none,outer loop,42 m,18,0.05,0.0499368,0.943878
+none,eased outer loop,42 m,6,0.01,0.00993761,0.935157
+none,eased outer loop,42 m,10,0.01,0.0099925,0.956618
+none,eased outer loop,42 m,14,0.01,0.00996609,0.95111
+none,eased outer loop,42 m,18,0.01,0.00993969,0.976609
+none,eased outer loop,42 m,6,0.05,0.0499437,0.927575
+none,eased outer loop,42 m,10,0.05,0.0499618,0.926952
+none,eased outer loop,42 m,14,0.05,0.0499583,0.927291
+none,eased outer loop,42 m,18,0.05,0.0499368,0.943878
+none,price only,42 m,6,0.01,0.00544925,0.944452
+none,price only,42 m,10,0.01,0.00281877,0.969011
+none,price only,42 m,14,0.01,0.00410205,0.960449
+none,price only,42 m,18,0.01,0.00308835,0.981876
+none,price only,42 m,6,0.05,0.0153695,0.961737
+none,price only,42 m,10,0.05,0.00571188,0.972644
+none,price only,42 m,14,0.05,0.00977642,0.96411
+none,price only,42 m,18,0.05,0.00482741,0.984552
+none,priced,42 m,6,0.01,0.00584945,0.9453
+none,priced,42 m,10,0.01,0.00362334,0.969359
+none,priced,42 m,14,0.01,0.00367614,0.960908
+none,priced,42 m,18,0.01,0.00393808,0.982918
+none,priced,42 m,6,0.05,0.0160163,0.963289
+none,priced,42 m,10,0.05,0.00647199,0.97296
+none,priced,42 m,14,0.05,0.00695904,0.964698
+none,priced,42 m,18,0.05,0.00667625,0.985848
+noise of 0.3 dB,outer loop,42 m,6,0.01,0.00993969,0.940957
+noise of 0.3 dB,outer loop,42 m,10,0.01,0.00997165,0.960399
+noise of 0.3 dB,outer loop,42 m,14,0.01,0.00996262,0.952992
+noise of 0.3 dB,outer loop,42 m,18,0.01,0.00995081,0.976208
+noise of 0.3 dB,outer loop,42 m,6,0.05,0.0499312,0.931002
+noise of 0.3 dB,outer loop,42 m,10,0.05,0.0499597,0.930497
+noise of 0.3 dB,outer loop,42 m,14,0.05,0.0499673,0.929001
+noise of 0.3 dB,outer loop,42 m,18,0.05,0.0499778,0.94521
+noise of 0.3 dB,eased outer loop,42 m,6,0.01,0.00993969,0.940957
+noise of 0.3 dB,eased outer loop,42 m,10,0.01,0.00997165,0.960399
+noise of 0.3 dB,eased outer loop,42 m,14,0.01,0.00996262,0.952992
+noise of 0.3 dB,eased outer loop,42 m,18,0.01,0.00995081,0.976208
+noise of 0.3 dB,eased outer loop,42 m,6,0.05,0.0499312,0.931002
+noise of 0.3 dB,eased outer loop,42 m,10,0.05,0.0499597,0.930497
+noise of 0.3 dB,eased outer loop,42 m,14,0.05,0.0499673,0.929001
+noise of 0.3 dB,eased outer loop,42 m,18,0.05,0.0499778,0.94521
+noise of 0.3 dB,price only,42 m,6,0.01,0.00186343,0.920037
+noise of 0.3 dB,price only,42 m,10,0.01,0.000300845,0.955975
+noise of 0.3 dB,price only,42 m,14,0.01,0.000382136,0.947662
+noise of 0.3 dB,price only,42 m,18,0.01,0.000230671,0.966666
+noise of 0.3 dB,price only,42 m,6,0.05,0.00296259,0.926398
+noise of 0.3 dB,price only,42 m,10,0.05,0.000364071,0.956536
+noise of 0.3 dB,price only,42 m,14,0.05,0.000505808,0.948528
+noise of 0.3 dB,price only,42 m,18,0.05,0.000247346,0.966891
+noise of 0.3 dB,priced,42 m,6,0.01,0.00753641,0.938829
+noise of 0.3 dB,priced,42 m,10,0.01,0.00698544,0.963021
+noise of 0.3 dB,priced,42 m,14,0.01,0.00618156,0.958596
+noise of 0.3 dB,priced,42 m,18,0.01,0.00579178,0.98233
+noise of 0.3 dB,priced,42 m,6,0.05,0.0215142,0.960192
+noise of 0.3 dB,priced,42 m,10,0.05,0.0131462,0.9702
+noise of 0.3 dB,priced,42 m,14,0.05,0.011644,0.963398
+noise of 0.3 dB,priced,42 m,18,0.05,0.0108262,0.984826
+1 dB too high,outer loop,42 m,6,0.01,0.00998068,0.937711
+1 dB too high,outer loop,42 m,10,0.01,0.0100363,0.956385
+1 dB too high,outer loop,42 m,14,0.01,0.0100113,0.95038
+1 dB too high,outer loop,42 m,18,0.01,0.00998972,0.97594
+1 dB too high,outer loop,42 m,6,0.05,0.0500195,0.927556
+1 dB too high,outer loop,42 m,10,0.05,0.050009,0.927155
+1 dB too high,outer loop,42 m,14,0.05,0.0500056,0.926857
+1 dB too high,outer loop,42 m,18,0.05,0.050032,0.943717
+1 dB too high,eased outer loop,42 m,6,0.01,0.00998068,0.937711
+1 dB too high,eased outer loop,42 m,10,0.01,0.0100363,0.956385
+1 dB too high,eased outer loop,42 m,14,0.01,0.0100113,0.95038
+1 dB too high,eased outer loop,42 m,18,0.01,0.00998972,0.97594
+1 dB too high,eased outer loop,42 m,6,0.05,0.0500195,0.927556
+1 dB too high,eased outer loop,42 m,10,0.05,0.050009,0.927155
+1 dB too high,eased outer loop,42 m,14,0.05,0.0500056,0.926857
+1 dB too high,eased outer loop,42 m,18,0.05,0.050032,0.943717
+1 dB too high,price only,42 m,6,0.01,0.0105386,0.941064
+1 dB too high,price only,42 m,10,0.01,0.0114349,0.951895
+1 dB too high,price only,42 m,14,0.01,0.0117211,0.946567
+1 dB too high,price only,42 m,18,0.01,0.00957423,0.977347
+1 dB too high,price only,42 m,6,0.05,0.0495366,0.944431
+1 dB too high,price only,42 m,10,0.05,0.0551963,0.932582
+1 dB too high,price only,42 m,14,0.05,0.0554305,0.929037
+1 dB too high,price only,42 m,18,0.05,0.045511,0.954935
+1 dB too high,priced,42 m,6,0.01,0.00759755,0.9297
+1 dB too high,priced,42 m,10,0.01,0.00740092,0.949107
+1 dB too high,priced,42 m,14,0.01,0.00715497,0.946829
+1 dB too high,priced,42 m,18,0.01,0.0059092,0.974829
+1 dB too high,priced,42 m,6,0.05,0.0166681,0.944427
+1 dB too high,priced,42 m,10,0.05,0.0135422,0.953847
+1 dB too high,priced,42 m,14,0.05,0.0126501,0.949367
+1 dB too high,priced,42 m,18,0.05,0.00891835,0.974768
+2 dB too high,outer loop,42 m,6,0.01,0.0100342,0.937595
+2 dB too high,outer loop,42 m,10,0.01,0.0100571,0.95736
+2 dB too high,outer loop,42 m,14,0.01,0.0100571,0.950452
+2 dB too high,outer loop,42 m,18,0.01,0.0100759,0.976846
+2 dB too high,outer loop,42 m,6,0.05,0.0500479,0.927247
+2 dB too high,outer loop,42 m,10,0.05,0.0500549,0.927483
+2 dB too high,outer loop,42 m,14,0.05,0.0500584,0.926531
+2 dB too high,outer loop,42 m,18,0.05,0.0500431,0.943701
+2 dB too high,eased outer loop,42 m,6,0.01,0.0100342,0.937595
+2 dB too high,eased outer loop,42 m,10,0.01,0.0100571,0.95736
+2 dB too high,eased outer loop,42 m,14,0.01,0.0100571,0.950452
+2 dB too high,eased outer loop,42 m,18,0.01,0.0100759,0.976846
+2 dB too high,eased outer loop,42 m,6,0.05,0.0500479,0.927247
+2 dB too high,eased outer loop,42 m,10,0.05,0.0500549,0.927483
+2 dB too high,eased outer loop,42 m,14,0.05,0.0500584,0.926531
+2 dB too high,eased outer loop,42 m,18,0.05,0.0500431,0.943701
+2 dB too high,price only,42 m,6,0.01,0.0120491,0.912926
+2 dB too high,price only,42 m,10,0.01,0.0138535,0.884311
+2 dB too high,price only,42 m,14,0.01,0.0147734,0.910589
+2 dB too high,price only,42 m,18,0.01,0.0142953,0.9556
+2 dB too high,price only,42 m,6,0.05,0.0581124,0.909855
+2 dB too high,price only,42 m,10,0.05,0.064831,0.880542
+2 dB too high,price only,42 m,14,0.05,0.0691526,0.884451
+2 dB too high,price only,42 m,18,0.05,0.0661143,0.920536
+2 dB too high,priced,42 m,6,0.01,0.00894415,0.881409
+2 dB too high,priced,42 m,10,0.01,0.00902882,0.88764
+2 dB too high,priced,42 m,14,0.01,0.00868281,0.905929
+2 dB too high,priced,42 m,18,0.01,0.00778028,0.951946
+2 dB too high,priced,42 m,6,0.05,0.0205881,0.902541
+2 dB too high,priced,42 m,10,0.05,0.0180285,0.90711
+2 dB too high,priced,42 m,14,0.05,0.015933,0.909635
+2 dB too high,priced,42 m,18,0.05,0.0129315,0.949139
+2 dB too low,outer loop,42 m,6,0.01,0.00984173,0.93403
+2 dB too low,outer loop,42 m,10,0.01,0.00989731,0.954013
+2 dB too low,outer loop,42 m,14,0.01,0.0098723,0.95018
+2 dB too low,outer loop,42 m,18,0.01,0.00985076,0.975688
+2 dB too low,outer loop,42 m,6,0.05,0.0498805,0.927128
+2 dB too low,outer loop,42 m,10,0.05,0.0498701,0.926781
+2 dB too low,outer loop,42 m,14,0.05,0.0498666,0.926661
+2 dB too low,outer loop,42 m,18,0.05,0.049893,0.943847
+2 dB too low,eased outer loop,42 m,6,0.01,0.00984173,0.93403
+2 dB too low,eased outer loop,42 m,10,0.01,0.00989731,0.954013
+2 dB too low,eased outer loop,42 m,14,0.01,0.0098723,0.95018
+2 dB too low,eased outer loop,42 m,18,0.01,0.00985076,0.975688
+2 dB too low,eased outer loop,42 m,6,0.05,0.0498805,0.927128
+2 dB too low,eased outer loop,42 m,10,0.05,0.0498701,0.926781
+2 dB too low,eased outer loop,42 m,14,0.05,0.0498666,0.926661
+2 dB too low,eased outer loop,42 m,18,0.05,0.049893,0.943847
+2 dB too low,price only,42 m,6,0.01,0,0.696995
+2 dB too low,price only,42 m,10,0.01,0,0.759864
+2 dB too low,price only,42 m,14,0.01,0,0.821301
+2 dB too low,price only,42 m,18,0.01,0,0.843624
+2 dB too low,price only,42 m,6,0.05,0,0.696995
+2 dB too low,price only,42 m,10,0.05,0,0.759864
+2 dB too low,price only,42 m,14,0.05,0,0.821301
+2 dB too low,price only,42 m,18,0.05,0,0.843624
+2 dB too low,priced,42 m,6,0.01,0.00497124,0.878858
+2 dB too low,priced,42 m,10,0.01,0.00398255,0.894272
+2 dB too low,priced,42 m,14,0.01,0.00367267,0.921315
+2 dB too low,priced,42 m,18,0.01,0.00366503,0.947988
+2 dB too low,priced,42 m,6,0.05,0.0109694,0.889169
+2 dB too low,priced,42 m,10,0.05,0.00758643,0.896821
+2 dB too low,priced,42 m,14,0.05,0.00564588,0.92223
+2 dB too low,priced,42 m,18,0.05,0.005937,0.949603
+none,outer loop,500 m night,6,0.01,0.0100143,0.929666
+none,outer loop,500 m night,10,0.01,0.0100143,0.954427
+none,outer loop,500 m night,14,0.01,0.00989146,0.934293
+none,outer loop,500 m night,18,0.01,0,1
+none,outer loop,500 m night,6,0.05,0.0499078,0.919585
+none,outer loop,500 m night,10,0.05,0.0499078,0.922596
+none,outer loop,500 m night,14,0.05,0.0499488,0.91388
+none,outer loop,500 m night,18,0.05,0,1
+none,eased outer loop,500 m night,6,0.01,0.0100143,0.929666
+none,eased outer loop,500 m night,10,0.01,0.0100143,0.954427
+none,eased outer loop,500 m night,14,0.01,0.00989146,0.934293
+none,eased outer loop,500 m night,18,0.01,0,1
+none,eased outer loop,500 m night,6,0.05,0.0499078,0.919585
+none,eased outer loop,500 m night,10,0.05,0.0499078,0.922596
+none,eased outer loop,500 m night,14,0.05,0.0499488,0.91388
+none,eased outer loop,500 m night,18,0.05,0,1
+none,price only,500 m night,6,0.01,0.00684006,0.925111
+none,price only,500 m night,10,0.01,0.000634856,0.974748
+none,price only,500 m night,14,0.01,0.00495597,0.940819
+none,price only,500 m night,18,0.01,0,0.999993
+none,price only,500 m night,6,0.05,0.0135982,0.946913
+none,price only,500 m night,10,0.05,0.000839648,0.976665
+none,price only,500 m night,14,0.05,0.00759779,0.943358
+none,price only,500 m night,18,0.05,0,0.999993
+none,priced,500 m night,6,0.01,0.00790498,0.933079
+none,priced,500 m night,10,0.01,0.00200696,0.974869
+none,priced,500 m night,14,0.01,0.00671718,0.940359
+none,priced,500 m night,18,0.01,0,0.999998
+none,priced,500 m night,6,0.05,0.0204587,0.95328
+none,priced,500 m night,10,0.05,0.00264182,0.975769
+none,priced,500 m night,14,0.05,0.0107106,0.943181
+none,priced,500 m night,18,0.05,0,0.999998
+noise of 0.3 dB,outer loop,500 m night,6,0.01,0.00989146,0.934414
+noise of 0.3 dB,outer loop,500 m night,10,0.01,0.00991194,0.958272
+noise of 0.3 dB,outer loop,500 m night,14,0.01,0.00989146,0.935923
+noise of 0.3 dB,outer loop,500 m night,18,0.01,0,1
+noise of 0.3 dB,outer loop,500 m night,6,0.05,0.0499078,0.923143
+noise of 0.3 dB,outer loop,500 m night,10,0.05,0.0499488,0.925477
+noise of 0.3 dB,outer loop,500 m night,14,0.05,0.0499283,0.914234
+noise of 0.3 dB,outer loop,500 m night,18,0.05,0,1
+noise of 0.3 dB,eased outer loop,500 m night,6,0.01,0.00989146,0.934414
+noise of 0.3 dB,eased outer loop,500 m night,10,0.01,0.00991194,0.958272
+noise of 0.3 dB,eased outer loop,500 m night,14,0.01,0.00989146,0.935923
+noise of 0.3 dB,eased outer loop,500 m night,18,0.01,0,1
+noise of 0.3 dB,eased outer loop,500 m night,6,0.05,0.0499078,0.923143
+noise of 0.3 dB,eased outer loop,500 m night,10,0.05,0.0499488,0.925477
+noise of 0.3 dB,eased outer loop,500 m night,14,0.05,0.0499283,0.914234
+noise of 0.3 dB,eased outer loop,500 m night,18,0.05,0,1
+noise of 0.3 dB,price only,500 m night,6,0.01,0.00188409,0.905163
+noise of 0.3 dB,price only,500 m night,10,0.01,0.000552939,0.972126
+noise of 0.3 dB,price only,500 m night,14,0.01,0.000245751,0.938968
+noise of 0.3 dB,price only,500 m night,18,0.01,0,0.999909
+noise of 0.3 dB,price only,500 m night,6,0.05,0.00215032,0.913049
+noise of 0.3 dB,price only,500 m night,10,0.05,0.000839648,0.975868
+noise of 0.3 dB,price only,500 m night,14,0.05,0.000286709,0.939384
+noise of 0.3 dB,price only,500 m night,18,0.05,0,0.999909
+noise of 0.3 dB,priced,500 m night,6,0.01,0.00819169,0.92873
+noise of 0.3 dB,priced,500 m night,10,0.01,0.00550891,0.970847
+noise of 0.3 dB,priced,500 m night,14,0.01,0.00792546,0.940217
+noise of 0.3 dB,priced,500 m night,18,0.01,0,0.999985
+noise of 0.3 dB,priced,500 m night,6,0.05,0.0239402,0.952776
+noise of 0.3 dB,priced,500 m night,10,0.05,0.00692197,0.972006
+noise of 0.3 dB,priced,500 m night,14,0.05,0.0158304,0.941188
+noise of 0.3 dB,priced,500 m night,18,0.05,0,0.999985
+1 dB too high,outer loop,500 m night,6,0.01,0.0100143,0.934774
+1 dB too high,outer loop,500 m night,10,0.01,0.0100553,0.956117
+1 dB too high,outer loop,500 m night,14,0.01,0.0100348,0.935705
+1 dB too high,outer loop,500 m night,18,0.01,0,1
+1 dB too high,outer loop,500 m night,6,0.05,0.0500102,0.919426
+1 dB too high,outer loop,500 m night,10,0.05,0.0500102,0.923092
+1 dB too high,outer loop,500 m night,14,0.05,0.0500102,0.912588
+1 dB too high,outer loop,500 m night,18,0.05,0,1
+1 dB too high,eased outer loop,500 m night,6,0.01,0.0100143,0.934774
+1 dB too high,eased outer loop,500 m night,10,0.01,0.0100553,0.956117
+1 dB too high,eased outer loop,500 m night,14,0.01,0.0100348,0.935705
+1 dB too high,eased outer loop,500 m night,18,0.01,0,1
+1 dB too high,eased outer loop,500 m night,6,0.05,0.0500102,0.919426
+1 dB too high,eased outer loop,500 m night,10,0.05,0.0500102,0.923092
+1 dB too high,eased outer loop,500 m night,14,0.05,0.0500102,0.912588
+1 dB too high,eased outer loop,500 m night,18,0.05,0,1
+1 dB too high,price only,500 m night,6,0.01,0.0116322,0.923256
+1 dB too high,price only,500 m night,10,0.01,0.0127586,0.953644
+1 dB too high,price only,500 m night,14,0.01,0.0132705,0.934198
+1 dB too high,price only,500 m night,18,0.01,0,1
+1 dB too high,price only,500 m night,6,0.05,0.0513619,0.942982
+1 dB too high,price only,500 m night,10,0.05,0.0556011,0.923297
+1 dB too high,price only,500 m night,14,0.05,0.05513,0.917244
+1 dB too high,price only,500 m night,18,0.05,0,1
+1 dB too high,priced,500 m night,6,0.01,0.00853983,0.917224
+1 dB too high,priced,500 m night,10,0.01,0.00872414,0.949535
+1 dB too high,priced,500 m night,14,0.01,0.00890846,0.922481
+1 dB too high,priced,500 m night,18,0.01,0,1
+1 dB too high,priced,500 m night,6,0.05,0.0198034,0.944858
+1 dB too high,priced,500 m night,10,0.05,0.0187794,0.952838
+1 dB too high,priced,500 m night,14,0.05,0.0188818,0.929796
+1 dB too high,priced,500 m night,18,0.05,0,1
+2 dB too high,outer loop,500 m night,6,0.01,0.0102396,0.932079
+2 dB too high,outer loop,500 m night,10,0.01,0.0101986,0.955035
+2 dB too high,outer loop,500 m night,14,0.01,0.0101372,0.936358
+2 dB too high,outer loop,500 m night,18,0.01,0,1
+2 dB too high,outer loop,500 m night,6,0.05,0.0501536,0.919958
+2 dB too high,outer loop,500 m night,10,0.05,0.0501536,0.921423
+2 dB too high,outer loop,500 m night,14,0.05,0.0502355,0.912988
+2 dB too high,outer loop,500 m night,18,0.05,0,1
+2 dB too high,eased outer loop,500 m night,6,0.01,0.0102396,0.932079
+2 dB too high,eased outer loop,500 m night,10,0.01,0.0101986,0.955035
+2 dB too high,eased outer loop,500 m night,14,0.01,0.0101372,0.936358
+2 dB too high,eased outer loop,500 m night,18,0.01,0,1
+2 dB too high,eased outer loop,500 m night,6,0.05,0.0501536,0.919958
+2 dB too high,eased outer loop,500 m night,10,0.05,0.0501536,0.921423
+2 dB too high,eased outer loop,500 m night,14,0.05,0.0502355,0.912988
+2 dB too high,eased outer loop,500 m night,18,0.05,0,1
+2 dB too high,price only,500 m night,6,0.01,0.0176121,0.904853
+2 dB too high,price only,500 m night,10,0.01,0.020725,0.943359
+2 dB too high,price only,500 m night,14,0.01,0.0204587,0.93013
+2 dB too high,price only,500 m night,18,0.01,0,1
+2 dB too high,price only,500 m night,6,0.05,0.0730084,0.912465
+2 dB too high,price only,500 m night,10,0.05,0.0917264,0.886814
+2 dB too high,price only,500 m night,14,0.05,0.0885931,0.885682
+2 dB too high,price only,500 m night,18,0.05,0,1
+2 dB too high,priced,500 m night,6,0.01,0.0101372,0.868323
+2 dB too high,priced,500 m night,10,0.01,0.0106082,0.844442
+2 dB too high,priced,500 m night,14,0.01,0.0105468,0.874177
+2 dB too high,priced,500 m night,18,0.01,0,1
+2 dB too high,priced,500 m night,6,0.05,0.0236945,0.899446
+2 dB too high,priced,500 m night,10,0.05,0.025169,0.876283
+2 dB too high,priced,500 m night,14,0.05,0.0228343,0.881725
+2 dB too high,priced,500 m night,18,0.05,0,1
+2 dB too low,outer loop,500 m night,6,0.01,0.00960475,0.930284
+2 dB too low,outer loop,500 m night,10,0.01,0.00964571,0.951791
+2 dB too low,outer loop,500 m night,14,0.01,0.00962523,0.932751
+2 dB too low,outer loop,500 m night,18,0.01,0,0.99906
+2 dB too low,outer loop,500 m night,6,0.05,0.0496007,0.918841
+2 dB too low,outer loop,500 m night,10,0.05,0.0496007,0.922263
+2 dB too low,outer loop,500 m night,14,0.05,0.0496007,0.912293
+2 dB too low,outer loop,500 m night,18,0.05,0,0.999808
+2 dB too low,eased outer loop,500 m night,6,0.01,0.00960475,0.930284
+2 dB too low,eased outer loop,500 m night,10,0.01,0.00964571,0.951791
+2 dB too low,eased outer loop,500 m night,14,0.01,0.00962523,0.932751
+2 dB too low,eased outer loop,500 m night,18,0.01,0,0.99906
+2 dB too low,eased outer loop,500 m night,6,0.05,0.0496007,0.918841
+2 dB too low,eased outer loop,500 m night,10,0.05,0.0496007,0.922263
+2 dB too low,eased outer loop,500 m night,14,0.05,0.0496007,0.912293
+2 dB too low,eased outer loop,500 m night,18,0.05,0,0.999808
+2 dB too low,price only,500 m night,6,0.01,0,0.7441
+2 dB too low,price only,500 m night,10,0.01,0,0.736909
+2 dB too low,price only,500 m night,14,0.01,0,0.806878
+2 dB too low,price only,500 m night,18,0.01,0,0.932892
+2 dB too low,price only,500 m night,6,0.05,0,0.7441
+2 dB too low,price only,500 m night,10,0.05,0,0.736909
+2 dB too low,price only,500 m night,14,0.05,0,0.806878
+2 dB too low,price only,500 m night,18,0.05,0,0.932892
+2 dB too low,priced,500 m night,6,0.01,0.00425968,0.872673
+2 dB too low,priced,500 m night,10,0.01,0.00356338,0.876208
+2 dB too low,priced,500 m night,14,0.01,0.00251894,0.883849
+2 dB too low,priced,500 m night,18,0.01,0,0.988562
+2 dB too low,priced,500 m night,6,0.05,0.0103215,0.884205
+2 dB too low,priced,500 m night,10,0.05,0.00780258,0.880246
+2 dB too low,priced,500 m night,14,0.05,0.00430063,0.884494
+2 dB too low,priced,500 m night,18,0.05,0,0.988562
+none,outer loop,500 m day,6,0.01,0.0113727,0.653242
+none,outer loop,500 m day,10,0.01,0.0112188,0.698922
+none,outer loop,500 m day,14,0.01,0.0113361,0.745673
+none,outer loop,500 m day,18,0.01,0.0112188,0.8865
+none,outer loop,500 m day,6,0.05,0.050765,0.746441
+none,outer loop,500 m day,10,0.05,0.0509343,0.766923
+none,outer loop,500 m day,14,0.05,0.0507779,0.805565
+none,outer loop,500 m day,18,0.05,0.0508561,0.912618
+none,eased outer loop,500 m day,6,0.01,0.0115094,0.658125
+none,eased outer loop,500 m day,10,0.01,0.0112188,0.698922
+none,eased outer loop,500 m day,14,0.01,0.0113361,0.745673
+none,eased outer loop,500 m day,18,0.01,0.0112188,0.8865
+none,eased outer loop,500 m day,6,0.05,0.0509212,0.747479
+none,eased outer loop,500 m day,10,0.05,0.0509343,0.766923
+none,eased outer loop,500 m day,14,0.05,0.0507779,0.805565
+none,eased outer loop,500 m day,18,0.05,0.0508561,0.912618
+none,price only,500 m day,6,0.01,0.0102971,0.599424
+none,price only,500 m day,10,0.01,0.0102041,0.663021
+none,price only,500 m day,14,0.01,0.0103198,0.716307
+none,price only,500 m day,18,0.01,0.00887343,0.86349
+none,price only,500 m day,6,0.05,0.041497,0.721553
+none,price only,500 m day,10,0.05,0.0410836,0.751238
+none,price only,500 m day,14,0.05,0.0377218,0.797038
+none,price only,500 m day,18,0.05,0.025213,0.910075
+none,priced,500 m day,6,0.01,0.0104175,0.605837
+none,priced,500 m day,10,0.01,0.010252,0.662461
+none,priced,500 m day,14,0.01,0.0102025,0.716386
+none,priced,500 m day,18,0.01,0.00934251,0.859921
+none,priced,500 m day,6,0.05,0.0440104,0.718986
+none,priced,500 m day,10,0.05,0.0439762,0.752905
+none,priced,500 m day,14,0.05,0.0427254,0.795427
+none,priced,500 m day,18,0.05,0.0302556,0.908666
+noise of 0.3 dB,outer loop,500 m day,6,0.01,0.0113636,0.651839
+noise of 0.3 dB,outer loop,500 m day,10,0.01,0.0112188,0.697266
+noise of 0.3 dB,outer loop,500 m day,14,0.01,0.0112579,0.745669
+noise of 0.3 dB,outer loop,500 m day,18,0.01,0.0112188,0.887337
+noise of 0.3 dB,outer loop,500 m day,6,0.05,0.0507451,0.746333
+noise of 0.3 dB,outer loop,500 m day,10,0.05,0.0509343,0.767249
+noise of 0.3 dB,outer loop,500 m day,14,0.05,0.0507779,0.80693
+noise of 0.3 dB,outer loop,500 m day,18,0.05,0.0508561,0.912643
+noise of 0.3 dB,eased outer loop,500 m day,6,0.01,0.0115094,0.656142
+noise of 0.3 dB,eased outer loop,500 m day,10,0.01,0.0112188,0.697266
+noise of 0.3 dB,eased outer loop,500 m day,14,0.01,0.0112579,0.745669
+noise of 0.3 dB,eased outer loop,500 m day,18,0.01,0.0112188,0.887337
+noise of 0.3 dB,eased outer loop,500 m day,6,0.05,0.0509052,0.746741
+noise of 0.3 dB,eased outer loop,500 m day,10,0.05,0.0509343,0.767249
+noise of 0.3 dB,eased outer loop,500 m day,14,0.05,0.0507779,0.80693
+noise of 0.3 dB,eased outer loop,500 m day,18,0.05,0.0508561,0.912643
+noise of 0.3 dB,price only,500 m day,6,0.01,0.0100633,0.602818
+noise of 0.3 dB,price only,500 m day,10,0.01,0.0100571,0.658789
+noise of 0.3 dB,price only,500 m day,14,0.01,0.0101634,0.716479
+noise of 0.3 dB,price only,500 m day,18,0.01,0.00895161,0.859347
+noise of 0.3 dB,price only,500 m day,6,0.05,0.0394232,0.721133
+noise of 0.3 dB,price only,500 m day,10,0.05,0.0398327,0.750805
+noise of 0.3 dB,price only,500 m day,14,0.05,0.0358455,0.797827
+noise of 0.3 dB,price only,500 m day,18,0.05,0.0241576,0.909586
+noise of 0.3 dB,priced,500 m day,6,0.01,0.0105594,0.609043
+noise of 0.3 dB,priced,500 m day,10,0.01,0.0102137,0.662386
+noise of 0.3 dB,priced,500 m day,14,0.01,0.0103979,0.719811
+noise of 0.3 dB,priced,500 m day,18,0.01,0.00953796,0.863896
+noise of 0.3 dB,priced,500 m day,6,0.05,0.0446849,0.722177
+noise of 0.3 dB,priced,500 m day,10,0.05,0.0442499,0.752549
+noise of 0.3 dB,priced,500 m day,14,0.05,0.0433899,0.79897
+noise of 0.3 dB,priced,500 m day,18,0.05,0.0304902,0.911244
+1 dB too high,outer loop,500 m day,6,0.01,0.0116111,0.651223
+1 dB too high,outer loop,500 m day,10,0.01,0.0115315,0.697602
+1 dB too high,outer loop,500 m day,14,0.01,0.0115315,0.744215
+1 dB too high,outer loop,500 m day,18,0.01,0.0114925,0.885364
+1 dB too high,outer loop,500 m day,6,0.05,0.0510204,0.745365
+1 dB too high,outer loop,500 m day,10,0.05,0.0511297,0.767075
+1 dB too high,outer loop,500 m day,14,0.05,0.0510124,0.804736
+1 dB too high,outer loop,500 m day,18,0.05,0.0511297,0.912015
+1 dB too high,eased outer loop,500 m day,6,0.01,0.0118173,0.65493
+1 dB too high,eased outer loop,500 m day,10,0.01,0.0115315,0.697602
+1 dB too high,eased outer loop,500 m day,14,0.01,0.0115315,0.744215
+1 dB too high,eased outer loop,500 m day,18,0.01,0.0114925,0.885364
+1 dB too high,eased outer loop,500 m day,6,0.05,0.0511564,0.746107
+1 dB too high,eased outer loop,500 m day,10,0.05,0.0511297,0.767075
+1 dB too high,eased outer loop,500 m day,14,0.05,0.0510124,0.804736
+1 dB too high,eased outer loop,500 m day,18,0.05,0.0511297,0.912015
+1 dB too high,price only,500 m day,6,0.01,0.0110306,0.6067
+1 dB too high,price only,500 m day,10,0.01,0.010867,0.662262
+1 dB too high,price only,500 m day,14,0.01,0.011297,0.710005
+1 dB too high,price only,500 m day,18,0.01,0.0104761,0.861278
+1 dB too high,price only,500 m day,6,0.05,0.0503597,0.724142
+1 dB too high,price only,500 m day,10,0.05,0.0506606,0.74532
+1 dB too high,price only,500 m day,14,0.05,0.0508952,0.790864
+1 dB too high,price only,500 m day,18,0.05,0.0378782,0.910641
+1 dB too high,priced,500 m day,6,0.01,0.0105463,0.584536
+1 dB too high,priced,500 m day,10,0.01,0.0103036,0.641367
+1 dB too high,priced,500 m day,14,0.01,0.0103588,0.696623
+1 dB too high,priced,500 m day,18,0.01,0.00953796,0.850759
+1 dB too high,priced,500 m day,6,0.05,0.0447767,0.699093
+1 dB too high,priced,500 m day,10,0.05,0.0446408,0.731726
+1 dB too high,priced,500 m day,14,0.05,0.0435072,0.779253
+1 dB too high,priced,500 m day,18,0.05,0.0310374,0.904493
+2 dB too high,outer loop,500 m day,6,0.01,0.0118762,0.654617
+2 dB too high,outer loop,500 m day,10,0.01,0.0118052,0.701723
+2 dB too high,outer loop,500 m day,14,0.01,0.0118052,0.744765
+2 dB too high,outer loop,500 m day,18,0.01,0.0117661,0.884705
+2 dB too high,outer loop,500 m day,6,0.05,0.051278,0.74537
+2 dB too high,outer loop,500 m day,10,0.05,0.0514033,0.767323
+2 dB too high,outer loop,500 m day,14,0.05,0.0512861,0.805926
+2 dB too high,outer loop,500 m day,18,0.05,0.0514033,0.912136
+2 dB too high,eased outer loop,500 m day,6,0.01,0.0120137,0.659624
+2 dB too high,eased outer loop,500 m day,10,0.01,0.0118052,0.701723
+2 dB too high,eased outer loop,500 m day,14,0.01,0.0118052,0.744765
+2 dB too high,eased outer loop,500 m day,18,0.01,0.0117661,0.884705
+2 dB too high,eased outer loop,500 m day,6,0.05,0.0513825,0.746183
+2 dB too high,eased outer loop,500 m day,10,0.05,0.0514033,0.767323
+2 dB too high,eased outer loop,500 m day,14,0.05,0.0512861,0.805926
+2 dB too high,eased outer loop,500 m day,18,0.05,0.0514033,0.912136
+2 dB too high,price only,500 m day,6,0.01,0.0126259,0.588553
+2 dB too high,price only,500 m day,10,0.01,0.0126261,0.630578
+2 dB too high,price only,500 m day,14,0.01,0.0134079,0.688948
+2 dB too high,price only,500 m day,18,0.01,0.0126652,0.856243
+2 dB too high,price only,500 m day,6,0.05,0.0512861,0.70587
+2 dB too high,price only,500 m day,10,0.05,0.0517942,0.724827
+2 dB too high,price only,500 m day,14,0.05,0.0522242,0.772891
+2 dB too high,price only,500 m day,18,0.05,0.0411618,0.908495
+2 dB too high,priced,500 m day,6,0.01,0.0110263,0.55298
+2 dB too high,priced,500 m day,10,0.01,0.010277,0.608992
+2 dB too high,priced,500 m day,14,0.01,0.0101761,0.663723
+2 dB too high,priced,500 m day,18,0.01,0.00957705,0.828538
+2 dB too high,priced,500 m day,6,0.05,0.0445159,0.675237
+2 dB too high,priced,500 m day,10,0.05,0.0440153,0.709087
+2 dB too high,priced,500 m day,14,0.05,0.0432335,0.760684
+2 dB too high,priced,500 m day,18,0.05,0.0313111,0.895644
+2 dB too low,outer loop,500 m day,6,0.01,0.0108104,0.64945
+2 dB too low,outer loop,500 m day,10,0.01,0.0107497,0.694721
+2 dB too low,outer loop,500 m day,14,0.01,0.0107497,0.74344
+2 dB too low,outer loop,500 m day,18,0.01,0.0107107,0.881261
+2 dB too low,outer loop,500 m day,6,0.05,0.0502355,0.744768
+2 dB too low,outer loop,500 m day,10,0.05,0.0503479,0.766749
+2 dB too low,outer loop,500 m day,14,0.05,0.0502306,0.804422
+2 dB too low,outer loop,500 m day,18,0.05,0.0503479,0.912101
+2 dB too low,eased outer loop,500 m day,6,0.01,0.0110188,0.653157
+2 dB too low,eased outer loop,500 m day,10,0.01,0.0107497,0.694721
+2 dB too low,eased outer loop,500 m day,14,0.01,0.0107497,0.74344
+2 dB too low,eased outer loop,500 m day,18,0.01,0.0107107,0.881261
+2 dB too low,eased outer loop,500 m day,6,0.05,0.0503724,0.74551
+2 dB too low,eased outer loop,500 m day,10,0.05,0.0503479,0.766749
+2 dB too low,eased outer loop,500 m day,14,0.05,0.0502306,0.804422
+2 dB too low,eased outer loop,500 m day,18,0.05,0.0503479,0.912101
+2 dB too low,price only,500 m day,6,0.01,0.00466034,0.55552
+2 dB too low,price only,500 m day,10,0.01,0.00420036,0.624013
+2 dB too low,price only,500 m day,14,0.01,0.00433899,0.683225
+2 dB too low,price only,500 m day,18,0.01,0.0035181,0.826525
+2 dB too low,price only,500 m day,6,0.05,0.0100806,0.641016
+2 dB too low,price only,500 m day,10,0.05,0.00816981,0.670898
+2 dB too low,price only,500 m day,14,0.05,0.00770073,0.725806
+2 dB too low,price only,500 m day,18,0.05,0.00582441,0.854424
+2 dB too low,priced,500 m day,6,0.01,0.00975436,0.637717
+2 dB too low,priced,500 m day,10,0.01,0.00965523,0.679521
+2 dB too low,priced,500 m day,14,0.01,0.00957705,0.730823
+2 dB too low,priced,500 m day,18,0.01,0.00887343,0.870607
+2 dB too low,priced,500 m day,6,0.05,0.0409272,0.734031
+2 dB too low,priced,500 m day,10,0.05,0.0420217,0.754665
+2 dB too low,priced,500 m day,14,0.05,0.0390509,0.800904
+2 dB too low,priced,500 m day,18,0.05,0.028692,0.910183
+none,outer loop,chamber fan,6,0.01,0.00972649,0.967875
+none,outer loop,chamber fan,10,0.01,0.0100056,0.981076
+none,outer loop,chamber fan,14,0.01,0.00972649,0.969504
+none,outer loop,chamber fan,18,0.01,0,1
+none,outer loop,chamber fan,6,0.05,0.049893,0.940675
+none,outer loop,chamber fan,10,0.05,0.0499953,0.94543
+none,outer loop,chamber fan,14,0.05,0.049679,0.941673
+none,outer loop,chamber fan,18,0.05,0,1
+none,eased outer loop,chamber fan,6,0.01,0.00972649,0.967875
+none,eased outer loop,chamber fan,10,0.01,0.0100056,0.981076
+none,eased outer loop,chamber fan,14,0.01,0.00972649,0.969504
+none,eased outer loop,chamber fan,18,0.01,0,1
+none,eased outer loop,chamber fan,6,0.05,0.049893,0.940675
+none,eased outer loop,chamber fan,10,0.05,0.0499953,0.94543
+none,eased outer loop,chamber fan,14,0.05,0.049679,0.941673
+none,eased outer loop,chamber fan,18,0.05,0,1
+none,price only,chamber fan,6,0.01,0.0133222,0.977324
+none,price only,chamber fan,10,0.01,0.00168853,0.990137
+none,price only,chamber fan,14,0.01,0.0156154,0.978868
+none,price only,chamber fan,18,0.01,0,1
+none,price only,chamber fan,6,0.05,0.0242581,0.987012
+none,price only,chamber fan,10,0.05,0.00253512,0.989562
+none,price only,chamber fan,14,0.05,0.0497209,0.963427
+none,price only,chamber fan,18,0.05,0,1
+none,priced,chamber fan,6,0.01,0.009773,0.972391
+none,priced,chamber fan,10,0.01,0.00104196,0.990581
+none,priced,chamber fan,14,0.01,0.0109359,0.980182
+none,priced,chamber fan,18,0.01,0,1
+none,priced,chamber fan,6,0.05,0.0179598,0.987115
+none,priced,chamber fan,10,0.05,0.00156759,0.990318
+none,priced,chamber fan,14,0.05,0.0214857,0.977038
+none,priced,chamber fan,18,0.05,0,1
+noise of 0.3 dB,outer loop,chamber fan,6,0.01,0.00970323,0.973174
+noise of 0.3 dB,outer loop,chamber fan,10,0.01,0.00980091,0.981048
+noise of 0.3 dB,outer loop,chamber fan,14,0.01,0.00970323,0.973784
+noise of 0.3 dB,outer loop,chamber fan,18,0.01,0,1
+noise of 0.3 dB,outer loop,chamber fan,6,0.05,0.0497721,0.946185
+noise of 0.3 dB,outer loop,chamber fan,10,0.05,0.0500651,0.945775
+noise of 0.3 dB,outer loop,chamber fan,14,0.05,0.0498651,0.943799
+noise of 0.3 dB,outer loop,chamber fan,18,0.05,0,1
+noise of 0.3 dB,eased outer loop,chamber fan,6,0.01,0.00970323,0.973174
+noise of 0.3 dB,eased outer loop,chamber fan,10,0.01,0.00980091,0.981048
+noise of 0.3 dB,eased outer loop,chamber fan,14,0.01,0.00970323,0.973784
+noise of 0.3 dB,eased outer loop,chamber fan,18,0.01,0,1
+noise of 0.3 dB,eased outer loop,chamber fan,6,0.05,0.0497721,0.946185
+noise of 0.3 dB,eased outer loop,chamber fan,10,0.05,0.0500651,0.945775
+noise of 0.3 dB,eased outer loop,chamber fan,14,0.05,0.0498651,0.943799
+noise of 0.3 dB,eased outer loop,chamber fan,18,0.05,0,1
+noise of 0.3 dB,price only,chamber fan,6,0.01,0.00366081,0.972036
+noise of 0.3 dB,price only,chamber fan,10,0.01,0.000176761,0.990647
+noise of 0.3 dB,price only,chamber fan,14,0.01,0.00283747,0.959001
+noise of 0.3 dB,price only,chamber fan,18,0.01,0,1
+noise of 0.3 dB,price only,chamber fan,6,0.05,0.0107312,0.979351
+noise of 0.3 dB,price only,chamber fan,10,0.05,0.000176761,0.990647
+noise of 0.3 dB,price only,chamber fan,14,0.05,0.00627965,0.95806
+noise of 0.3 dB,price only,chamber fan,18,0.05,0,1
+noise of 0.3 dB,priced,chamber fan,6,0.01,0.00515397,0.975083
+noise of 0.3 dB,priced,chamber fan,10,0.01,0.00172109,0.989432
+noise of 0.3 dB,priced,chamber fan,14,0.01,0.00624244,0.977803
+noise of 0.3 dB,priced,chamber fan,18,0.01,0,1
+noise of 0.3 dB,priced,chamber fan,6,0.05,0.0146711,0.986855
+noise of 0.3 dB,priced,chamber fan,10,0.05,0.00189785,0.989328
+noise of 0.3 dB,priced,chamber fan,14,0.05,0.0132012,0.9753
+noise of 0.3 dB,priced,chamber fan,18,0.05,0,1
+1 dB too high,outer loop,chamber fan,6,0.01,0.0100381,0.966986
+1 dB too high,outer loop,chamber fan,10,0.01,0.0100428,0.979506
+1 dB too high,outer loop,chamber fan,14,0.01,0.0100335,0.968493
+1 dB too high,outer loop,chamber fan,18,0.01,0,1
+1 dB too high,outer loop,chamber fan,6,0.05,0.0502047,0.941115
+1 dB too high,outer loop,chamber fan,10,0.05,0.0501489,0.94624
+1 dB too high,outer loop,chamber fan,14,0.05,0.049986,0.940514
+1 dB too high,outer loop,chamber fan,18,0.05,0,1
+1 dB too high,eased outer loop,chamber fan,6,0.01,0.0100381,0.966986
+1 dB too high,eased outer loop,chamber fan,10,0.01,0.0100428,0.979506
+1 dB too high,eased outer loop,chamber fan,14,0.01,0.0100335,0.968493
+1 dB too high,eased outer loop,chamber fan,18,0.01,0,1
+1 dB too high,eased outer loop,chamber fan,6,0.05,0.0502047,0.941115
+1 dB too high,eased outer loop,chamber fan,10,0.05,0.0501489,0.94624
+1 dB too high,eased outer loop,chamber fan,14,0.05,0.049986,0.940514
+1 dB too high,eased outer loop,chamber fan,18,0.05,0,1
+1 dB too high,price only,chamber fan,6,0.01,0.0372081,0.969639
+1 dB too high,price only,chamber fan,10,0.01,0.0414643,0.953449
+1 dB too high,price only,chamber fan,14,0.01,0.0501861,0.949322
+1 dB too high,price only,chamber fan,18,0.01,0,1
+1 dB too high,price only,chamber fan,6,0.05,0.0997256,0.911089
+1 dB too high,price only,chamber fan,10,0.05,0.178886,0.829358
+1 dB too high,price only,chamber fan,14,0.05,0.165183,0.850666
+1 dB too high,price only,chamber fan,18,0.05,0,1
+1 dB too high,priced,chamber fan,6,0.01,0.0248395,0.962206
+1 dB too high,priced,chamber fan,10,0.01,0.0251047,0.966639
+1 dB too high,priced,chamber fan,14,0.01,0.0297237,0.958321
+1 dB too high,priced,chamber fan,18,0.01,0,1
+1 dB too high,priced,chamber fan,6,0.05,0.0436552,0.959954
+1 dB too high,priced,chamber fan,10,0.05,0.0489766,0.940154
+1 dB too high,priced,chamber fan,14,0.05,0.0532189,0.932333
+1 dB too high,priced,chamber fan,18,0.05,0,1
+2 dB too high,outer loop,chamber fan,6,0.01,0.0103451,0.964993
+2 dB too high,outer loop,chamber fan,10,0.01,0.0106289,0.981276
+2 dB too high,outer loop,chamber fan,14,0.01,0.0103451,0.965892
+2 dB too high,outer loop,chamber fan,18,0.01,0,1
+2 dB too high,outer loop,chamber fan,6,0.05,0.0506466,0.94036
+2 dB too high,outer loop,chamber fan,10,0.05,0.050628,0.9452
+2 dB too high,outer loop,chamber fan,14,0.05,0.0502931,0.940682
+2 dB too high,outer loop,chamber fan,18,0.05,0,1
+2 dB too high,eased outer loop,chamber fan,6,0.01,0.0103451,0.964993
+2 dB too high,eased outer loop,chamber fan,10,0.01,0.0106289,0.981276
+2 dB too high,eased outer loop,chamber fan,14,0.01,0.0103451,0.965892
+2 dB too high,eased outer loop,chamber fan,18,0.01,0,1
+2 dB too high,eased outer loop,chamber fan,6,0.05,0.0506466,0.94036
+2 dB too high,eased outer loop,chamber fan,10,0.05,0.050628,0.9452
+2 dB too high,eased outer loop,chamber fan,14,0.05,0.0502931,0.940682
+2 dB too high,eased outer loop,chamber fan,18,0.05,0,1
+2 dB too high,price only,chamber fan,6,0.01,0.0648432,0.937113
+2 dB too high,price only,chamber fan,10,0.01,0.0953531,0.903141
+2 dB too high,price only,chamber fan,14,0.01,0.0941018,0.902474
+2 dB too high,price only,chamber fan,18,0.01,0,1
+2 dB too high,price only,chamber fan,6,0.05,0.238418,0.770952
+2 dB too high,price only,chamber fan,10,0.05,0.373616,0.644186
+2 dB too high,price only,chamber fan,14,0.05,0.345181,0.667218
+2 dB too high,price only,chamber fan,18,0.05,0,1
+2 dB too high,priced,chamber fan,6,0.01,0.0391385,0.926922
+2 dB too high,priced,chamber fan,10,0.01,0.0476416,0.921914
+2 dB too high,priced,chamber fan,14,0.01,0.0482696,0.926785
+2 dB too high,priced,chamber fan,18,0.01,0,1
+2 dB too high,priced,chamber fan,6,0.05,0.0726161,0.895372
+2 dB too high,priced,chamber fan,10,0.05,0.0865383,0.870764
+2 dB too high,priced,chamber fan,14,0.05,0.0847288,0.883203
+2 dB too high,priced,chamber fan,18,0.05,0,1
+2 dB too low,outer loop,chamber fan,6,0.01,0.00910782,0.959384
+2 dB too low,outer loop,chamber fan,10,0.01,0.00911248,0.971382
+2 dB too low,outer loop,chamber fan,14,0.01,0.00910317,0.962359
+2 dB too low,outer loop,chamber fan,18,0.01,0,0.998597
+2 dB too low,outer loop,chamber fan,6,0.05,0.0492744,0.939813
+2 dB too low,outer loop,chamber fan,10,0.05,0.0492185,0.94384
+2 dB too low,outer loop,chamber fan,14,0.05,0.0490557,0.939654
+2 dB too low,outer loop,chamber fan,18,0.05,0,0.999679
+2 dB too low,eased outer loop,chamber fan,6,0.01,0.00910782,0.959384
+2 dB too low,eased outer loop,chamber fan,10,0.01,0.00911248,0.971382
+2 dB too low,eased outer loop,chamber fan,14,0.01,0.00910317,0.962359
+2 dB too low,eased outer loop,chamber fan,18,0.01,0,0.998597
+2 dB too low,eased outer loop,chamber fan,6,0.05,0.0492744,0.939813
+2 dB too low,eased outer loop,chamber fan,10,0.05,0.0492185,0.94384
+2 dB too low,eased outer loop,chamber fan,14,0.05,0.0490557,0.939654
+2 dB too low,eased outer loop,chamber fan,18,0.05,0,0.999679
+2 dB too low,price only,chamber fan,6,0.01,0,0.81526
+2 dB too low,price only,chamber fan,10,0.01,0,0.832033
+2 dB too low,price only,chamber fan,14,0.01,0,0.850737
+2 dB too low,price only,chamber fan,18,0.01,0,0.988321
+2 dB too low,price only,chamber fan,6,0.05,0,0.81526
+2 dB too low,price only,chamber fan,10,0.05,0,0.832033
+2 dB too low,price only,chamber fan,14,0.05,0,0.850737
+2 dB too low,price only,chamber fan,18,0.05,0,0.988321
+2 dB too low,priced,chamber fan,6,0.01,0,0.840657
+2 dB too low,priced,chamber fan,10,0.01,0,0.836176
+2 dB too low,priced,chamber fan,14,0.01,0,0.850769
+2 dB too low,priced,chamber fan,18,0.01,0,0.9901
+2 dB too low,priced,chamber fan,6,0.05,0,0.840657
+2 dB too low,priced,chamber fan,10,0.05,0,0.836176
+2 dB too low,priced,chamber fan,14,0.05,0,0.850769
+2 dB too low,priced,chamber fan,18,0.05,0,0.9901
+none,outer loop,chamber heat,6,0.01,0.0431915,0.0218573
+none,outer loop,chamber heat,10,0.01,0.0158748,0.0863003
+none,outer loop,chamber heat,14,0.01,0.0124844,0.215776
+none,outer loop,chamber heat,18,0.01,0.0123062,0.278192
+none,outer loop,chamber heat,6,0.05,0.0522101,0.238361
+none,outer loop,chamber heat,10,0.05,0.0515009,0.442947
+none,outer loop,chamber heat,14,0.05,0.0514378,0.489563
+none,outer loop,chamber heat,18,0.05,0.0513648,0.570522
+none,eased outer loop,chamber heat,6,0.01,0.0354993,0.153465
+none,eased outer loop,chamber heat,10,0.01,0.0196183,0.215229
+none,eased outer loop,chamber heat,14,0.01,0.0149544,0.259373
+none,eased outer loop,chamber heat,18,0.01,0.013987,0.297812
+none,eased outer loop,chamber heat,6,0.05,0.0748106,0.42965
+none,eased outer loop,chamber heat,10,0.05,0.0615716,0.503039
+none,eased outer loop,chamber heat,14,0.05,0.0585462,0.528367
+none,eased outer loop,chamber heat,18,0.05,0.0560817,0.600854
+none,price only,chamber heat,6,0.01,0.0380054,0.225094
+none,price only,chamber heat,10,0.01,0.0227429,0.269705
+none,price only,chamber heat,14,0.01,0.0201479,0.313124
+none,price only,chamber heat,18,0.01,0.020098,0.397629
+none,price only,chamber heat,6,0.05,0.0572328,0.363316
+none,price only,chamber heat,10,0.05,0.051978,0.442225
+none,price only,chamber heat,14,0.05,0.0519026,0.501359
+none,price only,chamber heat,18,0.05,0.0522887,0.603848
+none,priced,chamber heat,6,0.01,0.0369313,0.213596
+none,priced,chamber heat,10,0.01,0.022155,0.26531
+none,priced,chamber heat,14,0.01,0.0186271,0.307797
+none,priced,chamber heat,18,0.01,0.0176463,0.383416
+none,priced,chamber heat,6,0.05,0.0544918,0.348039
+none,priced,chamber heat,10,0.05,0.0508043,0.448694
+none,priced,chamber heat,14,0.05,0.0504253,0.504966
+none,priced,chamber heat,18,0.05,0.0502904,0.603151
+noise of 0.3 dB,outer loop,chamber heat,6,0.01,0.0452381,0.0211736
+noise of 0.3 dB,outer loop,chamber heat,10,0.01,0.016406,0.0794352
+noise of 0.3 dB,outer loop,chamber heat,14,0.01,0.012488,0.215979
+noise of 0.3 dB,outer loop,chamber heat,18,0.01,0.0123324,0.27792
+noise of 0.3 dB,outer loop,chamber heat,6,0.05,0.0521739,0.236129
+noise of 0.3 dB,outer loop,chamber heat,10,0.05,0.0515038,0.443051
+noise of 0.3 dB,outer loop,chamber heat,14,0.05,0.0514344,0.490155
+noise of 0.3 dB,outer loop,chamber heat,18,0.05,0.0513629,0.570601
+noise of 0.3 dB,eased outer loop,chamber heat,6,0.01,0.035441,0.15385
+noise of 0.3 dB,eased outer loop,chamber heat,10,0.01,0.0195865,0.215952
+noise of 0.3 dB,eased outer loop,chamber heat,14,0.01,0.0149422,0.260053
+noise of 0.3 dB,eased outer loop,chamber heat,18,0.01,0.0139883,0.29871
+noise of 0.3 dB,eased outer loop,chamber heat,6,0.05,0.0749067,0.428829
+noise of 0.3 dB,eased outer loop,chamber heat,10,0.05,0.0615807,0.501851
+noise of 0.3 dB,eased outer loop,chamber heat,14,0.05,0.0585161,0.528099
+noise of 0.3 dB,eased outer loop,chamber heat,18,0.05,0.0560767,0.600487
+noise of 0.3 dB,price only,chamber heat,6,0.01,0.0379316,0.221937
+noise of 0.3 dB,price only,chamber heat,10,0.01,0.0222708,0.266786
+noise of 0.3 dB,price only,chamber heat,14,0.01,0.0195823,0.309692
+noise of 0.3 dB,price only,chamber heat,18,0.01,0.0194742,0.394257
+noise of 0.3 dB,price only,chamber heat,6,0.05,0.0566163,0.361585
+noise of 0.3 dB,price only,chamber heat,10,0.05,0.0517892,0.442879
+noise of 0.3 dB,price only,chamber heat,14,0.05,0.0517341,0.502135
+noise of 0.3 dB,price only,chamber heat,18,0.05,0.0520913,0.604429
+noise of 0.3 dB,priced,chamber heat,6,0.01,0.0367773,0.209429
+noise of 0.3 dB,priced,chamber heat,10,0.01,0.0216061,0.263625
+noise of 0.3 dB,priced,chamber heat,14,0.01,0.0182392,0.303581
+noise of 0.3 dB,priced,chamber heat,18,0.01,0.0172389,0.380468
+noise of 0.3 dB,priced,chamber heat,6,0.05,0.0540588,0.346656
+noise of 0.3 dB,priced,chamber heat,10,0.05,0.0507765,0.449582
+noise of 0.3 dB,priced,chamber heat,14,0.05,0.0504177,0.505486
+noise of 0.3 dB,priced,chamber heat,18,0.05,0.0502969,0.60582
+1 dB too high,outer loop,chamber heat,6,0.01,0.0469989,0.0218849
+1 dB too high,outer loop,chamber heat,10,0.01,0.0164603,0.0858119
+1 dB too high,outer loop,chamber heat,14,0.01,0.0126727,0.215644
+1 dB too high,outer loop,chamber heat,18,0.01,0.0124672,0.277883
+1 dB too high,outer loop,chamber heat,6,0.05,0.0525376,0.237966
+1 dB too high,outer loop,chamber heat,10,0.05,0.0516741,0.442527
+1 dB too high,outer loop,chamber heat,14,0.05,0.0515971,0.489583
+1 dB too high,outer loop,chamber heat,18,0.05,0.0515157,0.570543
+1 dB too high,eased outer loop,chamber heat,6,0.01,0.0359119,0.153712
+1 dB too high,eased outer loop,chamber heat,10,0.01,0.0198764,0.215143
+1 dB too high,eased outer loop,chamber heat,14,0.01,0.0151204,0.259744
+1 dB too high,eased outer loop,chamber heat,18,0.01,0.0141456,0.29777
+1 dB too high,eased outer loop,chamber heat,6,0.05,0.0750346,0.42942
+1 dB too high,eased outer loop,chamber heat,10,0.05,0.0617275,0.502544
+1 dB too high,eased outer loop,chamber heat,14,0.05,0.0586806,0.5282
+1 dB too high,eased outer loop,chamber heat,18,0.05,0.056219,0.600875
+1 dB too high,price only,chamber heat,6,0.01,0.0425061,0.265065
+1 dB too high,price only,chamber heat,10,0.01,0.0257776,0.288145
+1 dB too high,price only,chamber heat,14,0.01,0.0235147,0.330577
+1 dB too high,price only,chamber heat,18,0.01,0.0233322,0.419137
+1 dB too high,price only,chamber heat,6,0.05,0.0627814,0.388798
+1 dB too high,price only,chamber heat,10,0.05,0.055001,0.442616
+1 dB too high,price only,chamber heat,14,0.05,0.0550079,0.500884
+1 dB too high,price only,chamber heat,18,0.05,0.0551232,0.603857
+1 dB too high,priced,chamber heat,6,0.01,0.0397906,0.232207
+1 dB too high,priced,chamber heat,10,0.01,0.0238618,0.277259
+1 dB too high,priced,chamber heat,14,0.01,0.0205176,0.318103
+1 dB too high,priced,chamber heat,18,0.01,0.0193372,0.395292
+1 dB too high,priced,chamber heat,6,0.05,0.0569749,0.356083
+1 dB too high,priced,chamber heat,10,0.05,0.0512225,0.442879
+1 dB too high,priced,chamber heat,14,0.05,0.0506965,0.496922
+1 dB too high,priced,chamber heat,18,0.05,0.0504217,0.596364
+2 dB too high,outer loop,chamber heat,6,0.01,0.0498419,0.0220608
+2 dB too high,outer loop,chamber heat,10,0.01,0.0177198,0.081715
+2 dB too high,outer loop,chamber heat,14,0.01,0.0128552,0.216652
+2 dB too high,outer loop,chamber heat,18,0.01,0.0126306,0.278253
+2 dB too high,outer loop,chamber heat,6,0.05,0.0528576,0.238229
+2 dB too high,outer loop,chamber heat,10,0.05,0.0518437,0.442676
+2 dB too high,outer loop,chamber heat,14,0.05,0.0517556,0.48969
+2 dB too high,outer loop,chamber heat,18,0.05,0.0516643,0.570429
+2 dB too high,eased outer loop,chamber heat,6,0.01,0.0363848,0.153716
+2 dB too high,eased outer loop,chamber heat,10,0.01,0.0201229,0.214886
+2 dB too high,eased outer loop,chamber heat,14,0.01,0.0153006,0.259043
+2 dB too high,eased outer loop,chamber heat,18,0.01,0.0143094,0.297801
+2 dB too high,eased outer loop,chamber heat,6,0.05,0.0752799,0.429023
+2 dB too high,eased outer loop,chamber heat,10,0.05,0.0619022,0.502776
+2 dB too high,eased outer loop,chamber heat,14,0.05,0.0588374,0.528292
+2 dB too high,eased outer loop,chamber heat,18,0.05,0.0563761,0.60065
+2 dB too high,price only,chamber heat,6,0.01,0.0469314,0.298718
+2 dB too high,price only,chamber heat,10,0.01,0.0292346,0.307322
+2 dB too high,price only,chamber heat,14,0.01,0.0274797,0.345271
+2 dB too high,price only,chamber heat,18,0.01,0.0270709,0.439141
+2 dB too high,price only,chamber heat,6,0.05,0.070625,0.412244
+2 dB too high,price only,chamber heat,10,0.05,0.0611036,0.451857
+2 dB too high,price only,chamber heat,14,0.05,0.0611191,0.50807
+2 dB too high,price only,chamber heat,18,0.05,0.0604215,0.611684
+2 dB too high,priced,chamber heat,6,0.01,0.0419459,0.250153
+2 dB too high,priced,chamber heat,10,0.01,0.025604,0.289201
+2 dB too high,priced,chamber heat,14,0.01,0.0225143,0.327889
+2 dB too high,priced,chamber heat,18,0.01,0.0212961,0.405751
+2 dB too high,priced,chamber heat,6,0.05,0.05997,0.365083
+2 dB too high,priced,chamber heat,10,0.05,0.0522253,0.437085
+2 dB too high,priced,chamber heat,14,0.05,0.0512802,0.488054
+2 dB too high,priced,chamber heat,18,0.05,0.0506885,0.587665
+2 dB too low,outer loop,chamber heat,6,0.01,0.0363197,0.0211554
+2 dB too low,outer loop,chamber heat,10,0.01,0.0153699,0.081227
+2 dB too low,outer loop,chamber heat,14,0.01,0.0121082,0.21499
+2 dB too low,outer loop,chamber heat,18,0.01,0.0119799,0.277848
+2 dB too low,outer loop,chamber heat,6,0.05,0.0515726,0.237726
+2 dB too low,outer loop,chamber heat,10,0.05,0.051159,0.442221
+2 dB too low,outer loop,chamber heat,14,0.05,0.0511225,0.489429
+2 dB too low,outer loop,chamber heat,18,0.05,0.0510653,0.570497
+2 dB too low,eased outer loop,chamber heat,6,0.01,0.0345908,0.152985
+2 dB too low,eased outer loop,chamber heat,10,0.01,0.0191851,0.214641
+2 dB too low,eased outer loop,chamber heat,14,0.01,0.0145992,0.25927
+2 dB too low,eased outer loop,chamber heat,18,0.01,0.0136643,0.297705
+2 dB too low,eased outer loop,chamber heat,6,0.05,0.0744286,0.429169
+2 dB too low,eased outer loop,chamber heat,10,0.05,0.061235,0.502225
+2 dB too low,eased outer loop,chamber heat,14,0.05,0.0582139,0.528065
+2 dB too low,eased outer loop,chamber heat,18,0.05,0.0557726,0.600828
+2 dB too low,price only,chamber heat,6,0.01,0.0311923,0.134171
+2 dB too low,price only,chamber heat,10,0.01,0.017736,0.221963
+2 dB too low,price only,chamber heat,14,0.01,0.0145951,0.279115
+2 dB too low,price only,chamber heat,18,0.01,0.0149521,0.358992
+2 dB too low,price only,chamber heat,6,0.05,0.0508992,0.316759
+2 dB too low,price only,chamber heat,10,0.05,0.0503571,0.452235
+2 dB too low,price only,chamber heat,14,0.05,0.0502755,0.505452
+2 dB too low,price only,chamber heat,18,0.05,0.0503457,0.606903
+2 dB too low,priced,chamber heat,6,0.01,0.0333461,0.16989
+2 dB too low,priced,chamber heat,10,0.01,0.0190052,0.240275
+2 dB too low,priced,chamber heat,14,0.01,0.0156541,0.285705
+2 dB too low,priced,chamber heat,18,0.01,0.0148041,0.362488
+2 dB too low,priced,chamber heat,6,0.05,0.0514703,0.33563
+2 dB too low,priced,chamber heat,10,0.05,0.0504574,0.456917
+2 dB too low,priced,chamber heat,14,0.05,0.0502014,0.512339
+2 dB too low,priced,chamber heat,18,0.05,0.0500833,0.609335
+none,outer loop,chamber mixed A,6,0.01,0.0539409,0.0265236
+none,outer loop,chamber mixed A,10,0.01,0.0349323,0.0404188
+none,outer loop,chamber mixed A,14,0.01,0.0108005,0.222097
+none,outer loop,chamber mixed A,18,0.01,0.00952048,0.388851
+none,outer loop,chamber mixed A,6,0.05,0.0498504,0.405332
+none,outer loop,chamber mixed A,10,0.05,0.0501397,0.520325
+none,outer loop,chamber mixed A,14,0.05,0.0499965,0.705131
+none,outer loop,chamber mixed A,18,0.05,0.035939,0.788665
+none,eased outer loop,chamber mixed A,6,0.01,0.0171427,0.548444
+none,eased outer loop,chamber mixed A,10,0.01,0.0153028,0.539553
+none,eased outer loop,chamber mixed A,14,0.01,0.013361,0.556907
+none,eased outer loop,chamber mixed A,18,0.01,0.00935138,0.593301
+none,eased outer loop,chamber mixed A,6,0.05,0.0672626,0.671444
+none,eased outer loop,chamber mixed A,10,0.05,0.0588304,0.688964
+none,eased outer loop,chamber mixed A,14,0.05,0.052988,0.726209
+none,eased outer loop,chamber mixed A,18,0.05,0.0366617,0.79321
+none,price only,chamber mixed A,6,0.01,0.0129077,0.47009
+none,price only,chamber mixed A,10,0.01,0.0139543,0.503361
+none,price only,chamber mixed A,14,0.01,0.0129301,0.577035
+none,price only,chamber mixed A,18,0.01,0.0116131,0.671878
+none,price only,chamber mixed A,6,0.05,0.0403081,0.628146
+none,price only,chamber mixed A,10,0.05,0.0433165,0.666225
+none,price only,chamber mixed A,14,0.05,0.0410434,0.728584
+none,price only,chamber mixed A,18,0.05,0.0326946,0.797487
+none,priced,chamber mixed A,6,0.01,0.0115903,0.498926
+none,priced,chamber mixed A,10,0.01,0.0114012,0.518035
+none,priced,chamber mixed A,14,0.01,0.0104817,0.571654
+none,priced,chamber mixed A,18,0.01,0.00864101,0.65307
+none,priced,chamber mixed A,6,0.05,0.0386858,0.631082
+none,priced,chamber mixed A,10,0.05,0.0393114,0.661401
+none,priced,chamber mixed A,14,0.05,0.0377689,0.718203
+none,priced,chamber mixed A,18,0.05,0.0306701,0.78395
+noise of 0.3 dB,outer loop,chamber mixed A,6,0.01,0.0538509,0.0268644
+noise of 0.3 dB,outer loop,chamber mixed A,10,0.01,0.0351554,0.03922
+noise of 0.3 dB,outer loop,chamber mixed A,14,0.01,0.0109433,0.214681
+noise of 0.3 dB,outer loop,chamber mixed A,18,0.01,0.00951763,0.389562
+noise of 0.3 dB,outer loop,chamber mixed A,6,0.05,0.0498678,0.409707
+noise of 0.3 dB,outer loop,chamber mixed A,10,0.05,0.0501564,0.520663
+noise of 0.3 dB,outer loop,chamber mixed A,14,0.05,0.0500246,0.704936
+noise of 0.3 dB,outer loop,chamber mixed A,18,0.05,0.0359405,0.788625
+noise of 0.3 dB,eased outer loop,chamber mixed A,6,0.01,0.0172018,0.547115
+noise of 0.3 dB,eased outer loop,chamber mixed A,10,0.01,0.0153028,0.539234
+noise of 0.3 dB,eased outer loop,chamber mixed A,14,0.01,0.0134308,0.55483
+noise of 0.3 dB,eased outer loop,chamber mixed A,18,0.01,0.00933856,0.593377
+noise of 0.3 dB,eased outer loop,chamber mixed A,6,0.05,0.0674117,0.670983
+noise of 0.3 dB,eased outer loop,chamber mixed A,10,0.05,0.0588017,0.688901
+noise of 0.3 dB,eased outer loop,chamber mixed A,14,0.05,0.0530081,0.725561
+noise of 0.3 dB,eased outer loop,chamber mixed A,18,0.05,0.0366649,0.792995
+noise of 0.3 dB,price only,chamber mixed A,6,0.01,0.0124852,0.440694
+noise of 0.3 dB,price only,chamber mixed A,10,0.01,0.0136713,0.474498
+noise of 0.3 dB,price only,chamber mixed A,14,0.01,0.012482,0.554385
+noise of 0.3 dB,price only,chamber mixed A,18,0.01,0.0112666,0.659796
+noise of 0.3 dB,price only,chamber mixed A,6,0.05,0.0379764,0.624315
+noise of 0.3 dB,price only,chamber mixed A,10,0.05,0.0383026,0.6666
+noise of 0.3 dB,price only,chamber mixed A,14,0.05,0.0378108,0.727499
+noise of 0.3 dB,price only,chamber mixed A,18,0.05,0.0324242,0.797367
+noise of 0.3 dB,priced,chamber mixed A,6,0.01,0.0110313,0.478687
+noise of 0.3 dB,priced,chamber mixed A,10,0.01,0.0108251,0.493159
+noise of 0.3 dB,priced,chamber mixed A,14,0.01,0.0100106,0.55868
+noise of 0.3 dB,priced,chamber mixed A,18,0.01,0.00843929,0.645247
+noise of 0.3 dB,priced,chamber mixed A,6,0.05,0.0399422,0.631969
+noise of 0.3 dB,priced,chamber mixed A,10,0.05,0.0399191,0.663781
+noise of 0.3 dB,priced,chamber mixed A,14,0.05,0.038773,0.718839
+noise of 0.3 dB,priced,chamber mixed A,18,0.05,0.0310614,0.783755
+1 dB too high,outer loop,chamber mixed A,6,0.01,0.0580049,0.0265341
+1 dB too high,outer loop,chamber mixed A,10,0.01,0.0369627,0.0403647
+1 dB too high,outer loop,chamber mixed A,14,0.01,0.0111156,0.228347
+1 dB too high,outer loop,chamber mixed A,18,0.01,0.0098353,0.389421
+1 dB too high,outer loop,chamber mixed A,6,0.05,0.0503647,0.406828
+1 dB too high,outer loop,chamber mixed A,10,0.05,0.0505515,0.521877
+1 dB too high,outer loop,chamber mixed A,14,0.05,0.0502144,0.705417
+1 dB too high,outer loop,chamber mixed A,18,0.05,0.0361595,0.78928
+1 dB too high,eased outer loop,chamber mixed A,6,0.01,0.0174972,0.548115
+1 dB too high,eased outer loop,chamber mixed A,10,0.01,0.0156195,0.539561
+1 dB too high,eased outer loop,chamber mixed A,14,0.01,0.0136863,0.555292
+1 dB too high,eased outer loop,chamber mixed A,18,0.01,0.00959392,0.593731
+1 dB too high,eased outer loop,chamber mixed A,6,0.05,0.0675141,0.672617
+1 dB too high,eased outer loop,chamber mixed A,10,0.05,0.0590613,0.68879
+1 dB too high,eased outer loop,chamber mixed A,14,0.05,0.0532033,0.726032
+1 dB too high,eased outer loop,chamber mixed A,18,0.05,0.0368804,0.793613
+1 dB too high,price only,chamber mixed A,6,0.01,0.0174799,0.525856
+1 dB too high,price only,chamber mixed A,10,0.01,0.0183933,0.550683
+1 dB too high,price only,chamber mixed A,14,0.01,0.0163169,0.619906
+1 dB too high,price only,chamber mixed A,18,0.01,0.0136287,0.698613
+1 dB too high,price only,chamber mixed A,6,0.05,0.0525006,0.632126
+1 dB too high,price only,chamber mixed A,10,0.05,0.0533115,0.670848
+1 dB too high,price only,chamber mixed A,14,0.05,0.0527,0.72408
+1 dB too high,price only,chamber mixed A,18,0.05,0.0359527,0.80049
+1 dB too high,priced,chamber mixed A,6,0.01,0.014668,0.513507
+1 dB too high,priced,chamber mixed A,10,0.01,0.0138254,0.546281
+1 dB too high,priced,chamber mixed A,14,0.01,0.0125725,0.596902
+1 dB too high,priced,chamber mixed A,18,0.01,0.00948411,0.666593
+1 dB too high,priced,chamber mixed A,6,0.05,0.0422648,0.623218
+1 dB too high,priced,chamber mixed A,10,0.05,0.0427189,0.652923
+1 dB too high,priced,chamber mixed A,14,0.05,0.0407456,0.711931
+1 dB too high,priced,chamber mixed A,18,0.05,0.0313859,0.779299
+2 dB too high,outer loop,chamber mixed A,6,0.01,0.0620541,0.0264835
+2 dB too high,outer loop,chamber mixed A,10,0.01,0.0385867,0.0406136
+2 dB too high,outer loop,chamber mixed A,14,0.01,0.0115942,0.227006
+2 dB too high,outer loop,chamber mixed A,18,0.01,0.0101402,0.390563
+2 dB too high,outer loop,chamber mixed A,6,0.05,0.050988,0.388115
+2 dB too high,outer loop,chamber mixed A,10,0.05,0.0508876,0.521459
+2 dB too high,outer loop,chamber mixed A,14,0.05,0.0504537,0.704672
+2 dB too high,outer loop,chamber mixed A,18,0.05,0.0363782,0.789256
+2 dB too high,eased outer loop,chamber mixed A,6,0.01,0.0178611,0.54804
+2 dB too high,eased outer loop,chamber mixed A,10,0.01,0.0159384,0.539471
+2 dB too high,eased outer loop,chamber mixed A,14,0.01,0.0139689,0.555243
+2 dB too high,eased outer loop,chamber mixed A,18,0.01,0.00983011,0.594445
+2 dB too high,eased outer loop,chamber mixed A,6,0.05,0.0677751,0.671965
+2 dB too high,eased outer loop,chamber mixed A,10,0.05,0.0592658,0.689685
+2 dB too high,eased outer loop,chamber mixed A,14,0.05,0.0534356,0.725812
+2 dB too high,eased outer loop,chamber mixed A,18,0.05,0.0370992,0.79369
+2 dB too high,price only,chamber mixed A,6,0.01,0.0247379,0.561427
+2 dB too high,price only,chamber mixed A,10,0.01,0.0261102,0.5884
+2 dB too high,price only,chamber mixed A,14,0.01,0.0231693,0.649754
+2 dB too high,price only,chamber mixed A,18,0.01,0.0166711,0.721909
+2 dB too high,price only,chamber mixed A,6,0.05,0.0756221,0.639553
+2 dB too high,price only,chamber mixed A,10,0.05,0.0772781,0.667683
+2 dB too high,price only,chamber mixed A,14,0.05,0.0705861,0.719344
+2 dB too high,price only,chamber mixed A,18,0.05,0.0398274,0.805817
+2 dB too high,priced,chamber mixed A,6,0.01,0.0182382,0.525293
+2 dB too high,priced,chamber mixed A,10,0.01,0.0185976,0.552953
+2 dB too high,priced,chamber mixed A,14,0.01,0.0162112,0.606447
+2 dB too high,priced,chamber mixed A,18,0.01,0.0108787,0.678147
+2 dB too high,priced,chamber mixed A,6,0.05,0.0455288,0.603882
+2 dB too high,priced,chamber mixed A,10,0.05,0.0448964,0.638674
+2 dB too high,priced,chamber mixed A,14,0.05,0.0430757,0.694005
+2 dB too high,priced,chamber mixed A,18,0.05,0.0320585,0.775872
+2 dB too low,outer loop,chamber mixed A,6,0.01,0.0477749,0.0250972
+2 dB too low,outer loop,chamber mixed A,10,0.01,0.0312394,0.0402419
+2 dB too low,outer loop,chamber mixed A,14,0.01,0.00986851,0.22298
+2 dB too low,outer loop,chamber mixed A,18,0.01,0.00894065,0.382632
+2 dB too low,outer loop,chamber mixed A,6,0.05,0.0487173,0.412357
+2 dB too low,outer loop,chamber mixed A,10,0.05,0.0494358,0.521301
+2 dB too low,outer loop,chamber mixed A,14,0.05,0.0495114,0.705004
+2 dB too low,outer loop,chamber mixed A,18,0.05,0.0355041,0.788095
+2 dB too low,eased outer loop,chamber mixed A,6,0.01,0.0164514,0.547003
+2 dB too low,eased outer loop,chamber mixed A,10,0.01,0.0146705,0.539489
+2 dB too low,eased outer loop,chamber mixed A,14,0.01,0.0128558,0.554577
+2 dB too low,eased outer loop,chamber mixed A,18,0.01,0.00887544,0.591366
+2 dB too low,eased outer loop,chamber mixed A,6,0.05,0.0667681,0.671764
+2 dB too low,eased outer loop,chamber mixed A,10,0.05,0.0583579,0.688492
+2 dB too low,eased outer loop,chamber mixed A,14,0.05,0.0525239,0.725931
+2 dB too low,eased outer loop,chamber mixed A,18,0.05,0.0362274,0.792428
+2 dB too low,price only,chamber mixed A,6,0.01,0.00689275,0.394926
+2 dB too low,price only,chamber mixed A,10,0.01,0.00821381,0.44907
+2 dB too low,price only,chamber mixed A,14,0.01,0.00914202,0.504925
+2 dB too low,price only,chamber mixed A,18,0.01,0.00853056,0.615997
+2 dB too low,price only,chamber mixed A,6,0.05,0.0181056,0.502901
+2 dB too low,price only,chamber mixed A,10,0.05,0.0210271,0.575985
+2 dB too low,price only,chamber mixed A,14,0.05,0.0225423,0.657579
+2 dB too low,price only,chamber mixed A,18,0.05,0.0234618,0.76858
+2 dB too low,priced,chamber mixed A,6,0.01,0.00940709,0.46533
+2 dB too low,priced,chamber mixed A,10,0.01,0.00918518,0.465377
+2 dB too low,priced,chamber mixed A,14,0.01,0.00861777,0.521734
+2 dB too low,priced,chamber mixed A,18,0.01,0.00725801,0.622892
+2 dB too low,priced,chamber mixed A,6,0.05,0.0339224,0.6213
+2 dB too low,priced,chamber mixed A,10,0.05,0.0351005,0.658579
+2 dB too low,priced,chamber mixed A,14,0.05,0.0336399,0.716461
+2 dB too low,priced,chamber mixed A,18,0.05,0.0291622,0.787035
+none,outer loop,chamber mixed B,6,0.01,0.0115904,0.485472
+none,outer loop,chamber mixed B,10,0.01,0.0115163,0.49528
+none,outer loop,chamber mixed B,14,0.01,0.0111008,0.672659
+none,outer loop,chamber mixed B,18,0.01,0.0108546,0.769627
+none,outer loop,chamber mixed B,6,0.05,0.0508566,0.63227
+none,outer loop,chamber mixed B,10,0.05,0.0505712,0.765054
+none,outer loop,chamber mixed B,14,0.05,0.0506249,0.804064
+none,outer loop,chamber mixed B,18,0.05,0.0459801,0.876362
+none,eased outer loop,chamber mixed B,6,0.01,0.0142386,0.640154
+none,eased outer loop,chamber mixed B,10,0.01,0.0125253,0.656882
+none,eased outer loop,chamber mixed B,14,0.01,0.0116785,0.713471
+none,eased outer loop,chamber mixed B,18,0.01,0.011271,0.780826
+none,eased outer loop,chamber mixed B,6,0.05,0.0578375,0.749371
+none,eased outer loop,chamber mixed B,10,0.05,0.0536015,0.775734
+none,eased outer loop,chamber mixed B,14,0.05,0.0525439,0.807881
+none,eased outer loop,chamber mixed B,18,0.05,0.0468408,0.880774
+none,price only,chamber mixed B,6,0.01,0.0108972,0.612399
+none,price only,chamber mixed B,10,0.01,0.0106608,0.663318
+none,price only,chamber mixed B,14,0.01,0.0108375,0.725325
+none,price only,chamber mixed B,18,0.01,0.00980286,0.816772
+none,price only,chamber mixed B,6,0.05,0.0446474,0.722463
+none,price only,chamber mixed B,10,0.05,0.0447766,0.76876
+none,price only,chamber mixed B,14,0.05,0.0444924,0.80428
+none,price only,chamber mixed B,18,0.05,0.0275824,0.885088
+none,priced,chamber mixed B,6,0.01,0.0104771,0.620254
+none,priced,chamber mixed B,10,0.01,0.0102102,0.660939
+none,priced,chamber mixed B,14,0.01,0.0102609,0.720568
+none,priced,chamber mixed B,18,0.01,0.00843157,0.810902
+none,priced,chamber mixed B,6,0.05,0.0383165,0.719127
+none,priced,chamber mixed B,10,0.05,0.0391959,0.754402
+none,priced,chamber mixed B,14,0.05,0.0365372,0.798533
+none,priced,chamber mixed B,18,0.05,0.0253477,0.880442
+noise of 0.3 dB,outer loop,chamber mixed B,6,0.01,0.011681,0.486033
+noise of 0.3 dB,outer loop,chamber mixed B,10,0.01,0.0114061,0.490687
+noise of 0.3 dB,outer loop,chamber mixed B,14,0.01,0.0111202,0.670495
+noise of 0.3 dB,outer loop,chamber mixed B,18,0.01,0.010885,0.769287
+noise of 0.3 dB,outer loop,chamber mixed B,6,0.05,0.0508791,0.632993
+noise of 0.3 dB,outer loop,chamber mixed B,10,0.05,0.0506053,0.764011
+noise of 0.3 dB,outer loop,chamber mixed B,14,0.05,0.0505592,0.805523
+noise of 0.3 dB,outer loop,chamber mixed B,18,0.05,0.0459348,0.876092
+noise of 0.3 dB,eased outer loop,chamber mixed B,6,0.01,0.0142212,0.635896
+noise of 0.3 dB,eased outer loop,chamber mixed B,10,0.01,0.0124896,0.653106
+noise of 0.3 dB,eased outer loop,chamber mixed B,14,0.01,0.0116867,0.716691
+noise of 0.3 dB,eased outer loop,chamber mixed B,18,0.01,0.0113134,0.779993
+noise of 0.3 dB,eased outer loop,chamber mixed B,6,0.05,0.0579533,0.745674
+noise of 0.3 dB,eased outer loop,chamber mixed B,10,0.05,0.0536585,0.776329
+noise of 0.3 dB,eased outer loop,chamber mixed B,14,0.05,0.0525388,0.808746
+noise of 0.3 dB,eased outer loop,chamber mixed B,18,0.05,0.0468083,0.881043
+noise of 0.3 dB,price only,chamber mixed B,6,0.01,0.0107088,0.604294
+noise of 0.3 dB,price only,chamber mixed B,10,0.01,0.0108259,0.655954
+noise of 0.3 dB,price only,chamber mixed B,14,0.01,0.0107647,0.719206
+noise of 0.3 dB,price only,chamber mixed B,18,0.01,0.00954058,0.814528
+noise of 0.3 dB,price only,chamber mixed B,6,0.05,0.0419747,0.722444
+noise of 0.3 dB,price only,chamber mixed B,10,0.05,0.0428997,0.768546
+noise of 0.3 dB,price only,chamber mixed B,14,0.05,0.0417943,0.805329
+noise of 0.3 dB,price only,chamber mixed B,18,0.05,0.0265532,0.884742
+noise of 0.3 dB,priced,chamber mixed B,6,0.01,0.0105795,0.618062
+noise of 0.3 dB,priced,chamber mixed B,10,0.01,0.0103868,0.657543
+noise of 0.3 dB,priced,chamber mixed B,14,0.01,0.010357,0.715053
+noise of 0.3 dB,priced,chamber mixed B,18,0.01,0.0086126,0.807618
+noise of 0.3 dB,priced,chamber mixed B,6,0.05,0.038615,0.720692
+noise of 0.3 dB,priced,chamber mixed B,10,0.05,0.0400598,0.760801
+noise of 0.3 dB,priced,chamber mixed B,14,0.05,0.0377476,0.800017
+noise of 0.3 dB,priced,chamber mixed B,18,0.05,0.0253935,0.879862
+1 dB too high,outer loop,chamber mixed B,6,0.01,0.0121615,0.488779
+1 dB too high,outer loop,chamber mixed B,10,0.01,0.0120003,0.495964
+1 dB too high,outer loop,chamber mixed B,14,0.01,0.011491,0.672651
+1 dB too high,outer loop,chamber mixed B,18,0.01,0.0112594,0.769853
+1 dB too high,outer loop,chamber mixed B,6,0.05,0.0513928,0.634755
+1 dB too high,outer loop,chamber mixed B,10,0.05,0.0509431,0.765579
+1 dB too high,outer loop,chamber mixed B,14,0.05,0.0509536,0.803495
+1 dB too high,outer loop,chamber mixed B,18,0.05,0.0463368,0.876829
+1 dB too high,eased outer loop,chamber mixed B,6,0.01,0.0145634,0.641887
+1 dB too high,eased outer loop,chamber mixed B,10,0.01,0.0129493,0.656796
+1 dB too high,eased outer loop,chamber mixed B,14,0.01,0.0120448,0.714502
+1 dB too high,eased outer loop,chamber mixed B,18,0.01,0.0116403,0.781357
+1 dB too high,eased outer loop,chamber mixed B,6,0.05,0.0582099,0.747768
+1 dB too high,eased outer loop,chamber mixed B,10,0.05,0.0539672,0.775553
+1 dB too high,eased outer loop,chamber mixed B,14,0.05,0.0528694,0.807423
+1 dB too high,eased outer loop,chamber mixed B,18,0.05,0.047196,0.881496
+1 dB too high,price only,chamber mixed B,6,0.01,0.0142242,0.638048
+1 dB too high,price only,chamber mixed B,10,0.01,0.0155287,0.670288
+1 dB too high,price only,chamber mixed B,14,0.01,0.0156411,0.732216
+1 dB too high,price only,chamber mixed B,18,0.01,0.011502,0.829792
+1 dB too high,price only,chamber mixed B,6,0.05,0.0528511,0.730752
+1 dB too high,price only,chamber mixed B,10,0.05,0.0541103,0.761481
+1 dB too high,price only,chamber mixed B,14,0.05,0.053899,0.797303
+1 dB too high,price only,chamber mixed B,18,0.05,0.033955,0.884538
+1 dB too high,priced,chamber mixed B,6,0.01,0.0113543,0.608197
+1 dB too high,priced,chamber mixed B,10,0.01,0.0111199,0.641326
+1 dB too high,priced,chamber mixed B,14,0.01,0.0106054,0.706566
+1 dB too high,priced,chamber mixed B,18,0.01,0.00974812,0.814137
+1 dB too high,priced,chamber mixed B,6,0.05,0.040217,0.705738
+1 dB too high,priced,chamber mixed B,10,0.05,0.0401084,0.741704
+1 dB too high,priced,chamber mixed B,14,0.05,0.038146,0.78508
+1 dB too high,priced,chamber mixed B,18,0.05,0.0262642,0.876451
+2 dB too high,outer loop,chamber mixed B,6,0.01,0.0127001,0.48989
+2 dB too high,outer loop,chamber mixed B,10,0.01,0.0125486,0.496476
+2 dB too high,outer loop,chamber mixed B,14,0.01,0.0118859,0.671055
+2 dB too high,outer loop,chamber mixed B,18,0.01,0.0115923,0.771883
+2 dB too high,outer loop,chamber mixed B,6,0.05,0.0519188,0.637277
+2 dB too high,outer loop,chamber mixed B,10,0.05,0.0513216,0.766001
+2 dB too high,outer loop,chamber mixed B,14,0.05,0.0512552,0.804194
+2 dB too high,outer loop,chamber mixed B,18,0.05,0.0466856,0.87698
+2 dB too high,eased outer loop,chamber mixed B,6,0.01,0.0150222,0.641129
+2 dB too high,eased outer loop,chamber mixed B,10,0.01,0.0133369,0.656559
+2 dB too high,eased outer loop,chamber mixed B,14,0.01,0.0124181,0.714344
+2 dB too high,eased outer loop,chamber mixed B,18,0.01,0.0120002,0.781878
+2 dB too high,eased outer loop,chamber mixed B,6,0.05,0.0584773,0.748606
+2 dB too high,eased outer loop,chamber mixed B,10,0.05,0.0543384,0.776109
+2 dB too high,eased outer loop,chamber mixed B,14,0.05,0.0531731,0.809238
+2 dB too high,eased outer loop,chamber mixed B,18,0.05,0.047552,0.881442
+2 dB too high,price only,chamber mixed B,6,0.01,0.0241832,0.65822
+2 dB too high,price only,chamber mixed B,10,0.01,0.0272468,0.689396
+2 dB too high,price only,chamber mixed B,14,0.01,0.0255378,0.748152
+2 dB too high,price only,chamber mixed B,18,0.01,0.0159892,0.843963
+2 dB too high,price only,chamber mixed B,6,0.05,0.0721134,0.722613
+2 dB too high,price only,chamber mixed B,10,0.05,0.0764059,0.742495
+2 dB too high,price only,chamber mixed B,14,0.05,0.0737285,0.785838
+2 dB too high,price only,chamber mixed B,18,0.05,0.0417466,0.883581
+2 dB too high,priced,chamber mixed B,6,0.01,0.0147428,0.584485
+2 dB too high,priced,chamber mixed B,10,0.01,0.0141248,0.627567
+2 dB too high,priced,chamber mixed B,14,0.01,0.0132686,0.686963
+2 dB too high,priced,chamber mixed B,18,0.01,0.0106014,0.81598
+2 dB too high,priced,chamber mixed B,6,0.05,0.0432265,0.686332
+2 dB too high,priced,chamber mixed B,10,0.05,0.0423808,0.715387
+2 dB too high,priced,chamber mixed B,14,0.05,0.040543,0.765032
+2 dB too high,priced,chamber mixed B,18,0.05,0.027186,0.868136
+2 dB too low,outer loop,chamber mixed B,6,0.01,0.0104101,0.478346
+2 dB too low,outer loop,chamber mixed B,10,0.01,0.0104452,0.494688
+2 dB too low,outer loop,chamber mixed B,14,0.01,0.0103247,0.669717
+2 dB too low,outer loop,chamber mixed B,18,0.01,0.0101127,0.767534
+2 dB too low,outer loop,chamber mixed B,6,0.05,0.0498086,0.630519
+2 dB too low,outer loop,chamber mixed B,10,0.05,0.0498134,0.763897
+2 dB too low,outer loop,chamber mixed B,14,0.05,0.0498575,0.802149
+2 dB too low,outer loop,chamber mixed B,18,0.05,0.0452667,0.875838
+2 dB too low,eased outer loop,chamber mixed B,6,0.01,0.0132824,0.638947
+2 dB too low,eased outer loop,chamber mixed B,10,0.01,0.0117675,0.65557
+2 dB too low,eased outer loop,chamber mixed B,14,0.01,0.0109359,0.713395
+2 dB too low,eased outer loop,chamber mixed B,18,0.01,0.0105481,0.780808
+2 dB too low,eased outer loop,chamber mixed B,6,0.05,0.0571591,0.74501
+2 dB too low,eased outer loop,chamber mixed B,10,0.05,0.0528708,0.774535
+2 dB too low,eased outer loop,chamber mixed B,14,0.05,0.0517846,0.806182
+2 dB too low,eased outer loop,chamber mixed B,18,0.05,0.0461347,0.880427
+2 dB too low,price only,chamber mixed B,6,0.01,0.0047573,0.533291
+2 dB too low,price only,chamber mixed B,10,0.01,0.00513095,0.606332
+2 dB too low,price only,chamber mixed B,14,0.01,0.00507617,0.681106
+2 dB too low,price only,chamber mixed B,18,0.01,0.0048549,0.790398
+2 dB too low,price only,chamber mixed B,6,0.05,0.0109201,0.634129
+2 dB too low,price only,chamber mixed B,10,0.05,0.0115346,0.684513
+2 dB too low,price only,chamber mixed B,14,0.05,0.0113612,0.741194
+2 dB too low,price only,chamber mixed B,18,0.05,0.0114267,0.852804
+2 dB too low,priced,chamber mixed B,6,0.01,0.00983233,0.626159
+2 dB too low,priced,chamber mixed B,10,0.01,0.00971774,0.663477
+2 dB too low,priced,chamber mixed B,14,0.01,0.00954626,0.719796
+2 dB too low,priced,chamber mixed B,18,0.01,0.00769105,0.809981
+2 dB too low,priced,chamber mixed B,6,0.05,0.0354531,0.731562
+2 dB too low,priced,chamber mixed B,10,0.05,0.0358292,0.769296
+2 dB too low,priced,chamber mixed B,14,0.05,0.0331502,0.805916
+2 dB too low,priced,chamber mixed B,18,0.05,0.0233365,0.886842
