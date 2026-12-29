@@ -4,7 +4,7 @@
 
 **Adaptive modulation for free-space optical (FSO) laser links when the feedback arrives late**
 
-![Python](https://img.shields.io/badge/python-3.11%2B-257de0) ![PyTorch](https://img.shields.io/badge/forecaster-PyTorch%20GRU-d9601a) ![Data](https://img.shields.io/badge/data-7%20measured%20records-1b8a6b) ![License](https://img.shields.io/badge/code-MIT-666666)
+![Python](https://img.shields.io/badge/python-3.11%2B-257de0) [![tests](https://github.com/mahins32/fso-risk-controlled-modulation/actions/workflows/tests.yml/badge.svg)](https://github.com/mahins32/fso-risk-controlled-modulation/actions/workflows/tests.yml) ![PyTorch](https://img.shields.io/badge/forecaster-PyTorch%20GRU-d9601a) ![Data](https://img.shields.io/badge/data-7%20measured%20records-1b8a6b) ![License](https://img.shields.io/badge/code-MIT-666666)
 
 [Report (PDF)](report/risk_controlled_modulation_report.pdf) · [Word](report/risk_controlled_modulation_report.docx) · [Results](results/summary.md) · [Quick start](#quick-start)
 
